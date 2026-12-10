@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Standardsprache der Oberfläche: Deutsch.
+     Der App-Name (app_name) wird in app/build.gradle.kts festgelegt. -->
+<resources>
+    <string name="eyebrow">LOKAL · PRIVAT · OFFLINE</string>
+    <string name="headline">Ton aus Videos.\nOhne Umwege.</string>
+    <string name="subheadline">Videos und Audiodateien auswählen, Format und Qualität festlegen, Zielordner wählen – fertig.</string>
+
+    <!-- Menü -->
+    <string name="menu">Menü</string>
+    <string name="menu_settings">Einstellungen</string>
+    <string name="menu_log_view">Debug-Protokoll anzeigen</string>
+    <string name="menu_log_save">Debug-Protokoll speichern …</string>
+
+    <!-- Schritt 1: Dateien -->
+    <string name="step_files">1  DATEIEN</string>
+    <string name="choose_files">Dateien auswählen</string>
+    <string name="clear_files">Liste leeren</string>
+    <string name="empty_files">Noch keine Dateien ausgewählt</string>
+    <string name="selected_count">Ausgewählte Dateien: %1$d</string>
+    <string name="unknown_file">Datei</string>
+
+    <!-- Schritt 2: Ausgabeformat -->
+    <string name="step_format">2  AUSGABEFORMAT</string>
+    <string name="format_mp3">MP3  ·  echte MP3-Audiodatei</string>
+    <string name="format_aac">AAC  ·  kleinere Dateien, M4A-kompatibel</string>
+
+    <!-- Schritt 3: Qualität -->
+    <string name="step_quality">3  QUALITÄT</string>
+    <string name="bitrate_128">128 kbit/s  ·  kompakt</string>
+    <string name="bitrate_192">192 kbit/s  ·  ausgewogen</string>
+    <string name="bitrate_256">256 kbit/s  ·  hochwertig</string>
+    <string name="bitrate_320">320 kbit/s  ·  maximal</string>
+    <string name="bitrate_hint">Höhere Bitrate bedeutet bessere Qualität und größere Dateien.</string>
+
+    <!-- Schritt 4: Optionen -->
+    <string name="step_options">4  OPTIONEN</string>
+    <string name="cut_label">Schneiden</string>
+    <string name="cut_from">Von</string>
+    <string name="cut_to">Bis</string>
+    <string name="cut_min">Min</string>
+    <string name="cut_sec">Sek</string>
+    <string name="cut_error">Bitte gültige Schnittzeiten angeben (Endzeit nach Startzeit).</string>
+    <string name="split_label">Aufteilen</string>
+    <string name="split_every">Alle</string>
+    <string name="split_minutes_suffix">Minuten</string>
+    <string name="split_error">Bitte eine Teillänge von mindestens 1 Minute angeben.</string>
+
+    <!-- Schritt 5: Zielordner -->
+    <string name="step_folder">5  ZIELORDNER</string>
+    <string name="choose_folder">Ordner auswählen</string>
+    <string name="no_folder">Noch kein Zielordner ausgewählt</string>
+    <string name="folder_selected" translatable="false">✓  %1$s</string>
+
+    <!-- Schaltflächen -->
+    <string name="convert">Stapelkonvertierung starten</string>
+    <string name="stop">Konvertierung stoppen</string>
+    <string name="reset">Zurücksetzen</string>
+    <string name="exit">Beenden</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="close">Schließen</string>
+    <string name="back">Zurück</string>
+    <string name="privacy_note">Die Dateien verlassen das Gerät nicht.</string>
+    <string name="background_note">Die Konvertierung läuft auch im Hintergrund weiter (Android begrenzt das auf etwa 6 Stunden).</string>
+
+    <!-- Fortschritt -->
+    <string name="progress_file_title">Datei %1$d von %2$d  ·  %3$s</string>
+    <string name="progress_percent">%1$d %%</string>
+    <string name="progress_elapsed">Vergangen: %1$s</string>
+    <string name="progress_remaining">Restzeit: ca. %1$s</string>
+    <string name="progress_remaining_unknown">Restzeit: wird berechnet …</string>
+    <string name="progress_total_time">Gesamtdauer: %1$s</string>
+    <string name="copying">Datei wird vorbereitet …</string>
+    <string name="encoding">MP3 wird mit %1$d kbit/s kodiert …</string>
+    <string name="encoding_pct">MP3 · %1$d kbit/s · %2$d %%</string>
+    <string name="encoding_aac">AAC wird mit %1$d kbit/s kodiert …</string>
+    <string name="encoding_aac_pct">AAC · %1$d kbit/s · %2$d %%</string>
+    <string name="saving">Wird im Zielordner gespeichert …</string>
+    <string name="saving_part">Wird im Zielordner gespeichert … (%1$d/%2$d)</string>
+    <string name="finished">Fertig: %1$d gespeichert, %2$d fehlgeschlagen</string>
+    <string name="stopped">Verarbeitung gestoppt</string>
+    <string name="stopping">Wird gestoppt …</string>
+    <string name="stopped_time_limit">Android hat die Hintergrundarbeit nach Erreichen der Zeitgrenze beendet.</string>
+    <string name="stopped_time_limit_short">Zeitgrenze für Hintergrundarbeit erreicht</string>
+
+    <!-- Fehler und Prüfung -->
+    <string name="need_files">Bitte zuerst mindestens eine Datei auswählen.</string>
+    <string name="need_folder">Bitte einen Zielordner auswählen.</string>
+    <string name="generic_error">Konvertierung fehlgeschlagen</string>
+    <string name="no_audio_track">Datei enthält keine Audiospur</string>
+    <string name="timeout_error">Zeitüberschreitung – die Konvertierung reagiert nicht</string>
+    <string name="err_temp_dir">Temporärer Ordner nicht verfügbar</string>
+    <string name="err_no_folder">Kein Zielordner ausgewählt</string>
+    <string name="err_folder_unsupported">Zielordner wird vom Gerät nicht unterstützt</string>
+    <string name="err_create_file">Zieldatei konnte nicht erstellt werden</string>
+    <string name="err_write_permission">Keine Schreibberechtigung für den Zielordner</string>
+    <string name="err_read_source">Quelldatei kann nicht gelesen werden</string>
+    <string name="err_source_access">Kein Zugriff mehr auf die Quelldatei</string>
+    <string name="err_write_target">Zieldatei kann nicht geschrieben werden</string>
+    <string name="err_storage">Nicht genügend freier Gerätespeicher</string>
+    <string name="err_channels">Nicht unterstützte Kanalzahl: %1$d</string>
+    <string name="err_stopped">Verarbeitung gestoppt</string>
+
+    <!-- Dateistatus -->
+    <string name="item_waiting">Wartet</string>
+    <string name="item_working">In Arbeit</string>
+    <string name="item_done">Gespeichert</string>
+    <string name="item_error">Fehler</string>
+    <string name="item_stopped">Nicht verarbeitet</string>
+
+    <!-- Zurücksetzen / Beenden -->
+    <string name="reset_title">Alles zurücksetzen?</string>
+    <string name="reset_message">Dateiliste, Ausgabeformat, Qualität, Schneiden/Aufteilen und Zielordner werden auf die Standardwerte zurückgesetzt.</string>
+    <string name="reset_done">Eingaben zurückgesetzt</string>
+    <string name="reset_running">Bitte zuerst die laufende Konvertierung stoppen.</string>
+    <string name="exit_title">App beenden?</string>
+    <string name="exit_running_message">Eine Konvertierung läuft noch. Beim Beenden wird sie abgebrochen.</string>
+
+    <!-- Benachrichtigung -->
+    <string name="notif_channel">Konvertierung</string>
+    <string name="notif_channel_desc">Fortschritt der Stapelkonvertierung</string>
+    <string name="notif_title">Konvertierung läuft – Datei %1$d von %2$d</string>
+    <string name="notif_done_title">Konvertierung abgeschlossen</string>
+    <string name="notif_stop">Stoppen</string>
+
+    <!-- Einstellungen -->
+    <string name="settings_title">Einstellungen</string>
+    <string name="language_header">SPRACHE</string>
+    <string name="language_hint">Tippen, um die Liste auf- oder zuzuklappen</string>
+    <string name="log_header">DEBUG-PROTOKOLL</string>
+    <string name="log_status_install">Aktiv – erste 24 Stunden nach der Installation (bis %1$s)</string>
+    <string name="log_status_after_start">Aktiv – Zeitraum nach dem App-Start (bis %1$s)</string>
+    <string name="log_status_permanent">Aktiv – dauerhaft</string>
+    <string name="log_status_manual">Aktiv – manuell eingeschaltet</string>
+    <string name="log_status_inactive">Derzeit nicht aktiv</string>
+    <string name="log_manual">Protokoll sofort aktivieren (bleibt an, bis es wieder ausgeschaltet wird)</string>
+    <string name="log_after_start">Protokollierung nach jedem App-Start:</string>
+    <string name="minutes">Minuten</string>
+    <string name="log_permanent">Dauerhaft</string>
+    <string name="log_rules">In den ersten 24 Stunden nach der Erstinstallation wird immer protokolliert. Danach nur im eingestellten Zeitraum nach jedem Start (Standard: 1 Minute) oder solange die Sofort-Aktivierung eingeschaltet ist. Pro Nutzung entsteht eine eigene .txt-Datei.</string>
+    <string name="log_files_info">Gespeicherte Protokolle: %1$d (%2$s)</string>
+    <string name="log_view">Protokoll anzeigen</string>
+    <string name="log_save">Protokoll speichern …</string>
+    <string name="log_save_all">Alle Protokolle speichern …</string>
+    <string name="log_delete">Alle Protokolle löschen</string>
+    <string name="log_delete_confirm">Alle gespeicherten Debug-Protokolle werden gelöscht.</string>
+    <string name="log_empty">Es gibt noch kein Debug-Protokoll.</string>
+    <string name="log_saved">Protokoll gespeichert</string>
+    <string name="log_save_failed">Speichern fehlgeschlagen</string>
+    <string name="log_deleted">Alle Protokolle gelöscht</string>
+    <string name="about_header">ÜBER DIE APP</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_text">Arbeitet vollständig offline. Die App hat keine Internetberechtigung; die Dateien verlassen das Gerät nicht.</string>
+
+    <!-- Sprachwahl beim ersten Start -->
+    <string name="picker_title">Sprache wählen</string>
+    <string name="picker_subtitle">Die Sprache lässt sich später jederzeit in den Einstellungen ändern.</string>
+    <string name="picker_continue">Weiter</string>
+</resources>
